@@ -17,3 +17,5 @@ public void Add(LogEvent logEvent)
         // ...
     }
 ```
+1. Enum Type - PascalCasing
+ * 'public enum Color'

@@ -2,7 +2,7 @@
 1. PascalCasing
 1. camelCasing
 
-##### Casing For C#
+##### Casing For C-Sharp
 1. Class Name - PascalCasing
  * `public class UserLog`
 1. Method Name - PascalCasing

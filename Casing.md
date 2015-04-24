@@ -45,7 +45,7 @@ public event ValueChanged
 ```
 Exception - PascalCasing
 ``` c# 
-public event KeyValuePairException
+public class KeyValuePairException
 ```
 Interface - PascalCasing prefixed by I
 ``` c# 

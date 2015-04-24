@@ -31,5 +31,21 @@ public enum Color
     Cyan
 }
 ```
-1. Enum Type - PascalCasing
- * `public enum Color`
+1. Event - PascalCasing
+ * `public event ValueChanged`
+1. Exception - PascalCasing
+ * `public event KeyValuePairException`
+1. Interface - PascalCasing prefixed by I
+ * `public interface IDisposable`
+1. Interface - PascalCasing prefixed by I
+ * `public interface IDisposable`
+1. Namespace - PascalCasing seperated by dot(.)
+ * `System.Data`
+1. Namespace - PascalCasing
+ * `Public Name {get;set;}`
+1. Routes or anything that generates a URL - dash separated small letters
+ * `project-list`
+1. Constant - PascalCasing
+ * `public static const string ShippingType = "DropShip";`
+ 
+

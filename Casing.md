@@ -1,8 +1,10 @@
-##### Types Of Casing
+Types Of Casing
+---
 1. PascalCasing
 1. camelCasing
 
-##### Casing For C-Sharp
+Casing For C-Sharp
+---
 Class Name - PascalCasing
 ``` c# 
 public class UserLog 
@@ -50,18 +52,14 @@ public class KeyValuePairException
 Interface - PascalCasing prefixed by I
 ``` c# 
 public interface IDisposable
-```
-Interface - PascalCasing prefixed by I
-``` c# 
-public interface IDisposable
 ``` 
 Namespace - PascalCasing seperated by dot(.)
 ``` c# 
 System.Data
 ```
-Namespace - PascalCasing
+Property - PascalCasing
 ``` c# 
-Public Name {get;set;}
+Public string Name {get;set;}
 ```
 Routes or anything that generates a URL - dash separated small letters
 ``` c# 
@@ -72,4 +70,16 @@ Constant - PascalCasing
 public static const string ShippingType = "DropShip";
 ```
  
+Javascript Casing
+---
+* Function Name - camelCasing
+* Function Parameter - camelCasing
+* Variable Name - camelCasing
+* Object Property - camelCasing
+``` JS
+function getUser(search){ 
+var userName = "Amit";
+var user = { firstName = "Amit" };
+}
+``` 
 

@@ -18,4 +18,18 @@ public void Add(LogEvent logEvent)
     }
 ```
 1. Enum Type - PascalCasing
- * 'public enum Color'
+ * `public enum Color`
+1. Enum Values - PascalCasing
+``` c#
+public enum Color
+{
+    Red,
+    Green,
+    Blue,
+    Yellow,
+    Magenta,
+    Cyan
+}
+```
+1. Enum Type - PascalCasing
+ * `public enum Color`

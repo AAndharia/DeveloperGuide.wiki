@@ -34,9 +34,9 @@ This documents describes how to define names of various variables, database tabl
 ##### Service Method Names #####
 1. Each service method will always be created inside a region of a feature
 1. Method that selects only one object
- 1. Get Single Record from Single Entity Without Any Filter - Get\<Entity\>
- 1. Get Single Record from Single Entity With Filter By Single Parameter - Get\<Entity\>By\<Parameter Field Name\>
- 1. Get Single Record from Single Entity With Filter By Multiple Parameters - Get\<Entity\>\<By\>\<Logical Name Of Para, VM Of Para\> + Optional \<For,To\>\<Logical Purpose\>
- 1. Get Single Record from Mixed Entities Without Any Filter - Get\<VM\>\<For,To\>\<Logical Name, Purpose\>
- 1. Get Single Record from Mixed Entities With Filter By Single Parameter - Get\<VM\>By\<Parameter Field Name\>
- 1. Get Single Record from Mixed Entities With Filter By Multiple Parameters - Get\<VM\>\<By\>\<Local Name Of Para, VM Of Para\> + Optional \<For,To\>\<Logical Purpose\>1. Method that selects more than one objects
+ 1. Get Single Record from Single Entity Without Any Filter - Get\<Entity\> - Example - GetUser
+ 1. Get Single Record from Single Entity With Filter By Single Parameter - Get\<Entity\>By\<Parameter Field Name\> - Example - GetUserByEmail
+ 1. Get Single Record from Single Entity With Filter By Multiple Parameters - Get\<Entity\>\<By\>\<Logical Name Of Para, VM Of Para\> + Optional \<For,To\>\<Logical Purpose\> - Example - GetUserByCredentials, GetUserByGroupInfoForLogin
+ 1. Get Single Record from Mixed Entities Without Any Filter - Get\<VM\>\<For,To\>\<Logical Name, Purpose\> - Example - GetUserInfo
+ 1. Get Single Record from Mixed Entities With Filter By Single Parameter - Get\<VM\>By\<Parameter Field Name\> - Example - GetUserInfoById
+ 1. Get Single Record from Mixed Entities With Filter By Multiple Parameters - Get\<VM\>\<By\>\<Local Name Of Para, VM Of Para\> + Optional \<For,To\>\<Logical Purpose\>- Example - GetUserInfoByCredentials, GetUserInfoByGroupInfoForLogin

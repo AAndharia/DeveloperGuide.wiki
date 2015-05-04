@@ -40,3 +40,10 @@ This documents describes how to define names of various variables, database tabl
  1. Get Single Record from Mixed Entities Without Any Filter - Get\<VM\>\<For,To\>\<Logical Name, Purpose\> - Example - GetUserInfo
  1. Get Single Record from Mixed Entities With Filter By Single Parameter - Get\<VM\>By\<Parameter Field Name\> - Example - GetUserInfoById
  1. Get Single Record from Mixed Entities With Filter By Multiple Parameters - Get\<VM\>\<By\>\<Local Name Of Para, VM Of Para\> + Optional \<For,To\>\<Logical Purpose\>- Example - GetUserInfoByCredentials, GetUserInfoByGroupInfoForLogin
+1. Method that selects multiple objects or say list
+ 1. Get List Of Records from Single Entity Without Any Filter - List\<Entity\>s - Example - ListUsers
+ 1. Get List Of Records from Single Entity With Filter By Single Parameter - List\<Entity\>sBy\<Parameter Field Name\> - Example - ListUsersByName
+ 1. Get List Of Records from Single Entity With Filter By Multiple Parameters - List\<Entity\>s\<By\>\<Logical Name Of Para, VM Of Para\> + Optional \<For,To\>\<Logical Purpose\> - Example - ListUsersByNameForSearchEmployee
+ 1. Get List Of Records from Mixed Entities Without Any Filter - List\<VM\>\<For,To\>\<Logical Name, Purpose\> - Example - ListUserInfo
+ 1. Get List Of Records from Mixed Entities With Filter By Single Parameter  - List\<VM\>By\<Parameter Field Name\> - Example - ListUserInfoByName
+ 1. Get List Of Records from Mixed Entities With Filter By Multiple Parameters  - List\<VM\>By\<Parameter Field Name\> - Example - ListUsersByNameForSearchEmployee

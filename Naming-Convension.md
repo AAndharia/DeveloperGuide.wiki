@@ -48,8 +48,18 @@ This documents describes how to define names of various variables, database tabl
  1. Get List Of Records from Mixed Entities With Filter By Single Parameter  - List\<VM\>By\<Parameter Field Name\> - Example - ListUserInfoByName
  1. Get List Of Records from Mixed Entities With Filter By Multiple Parameters  - List\<VM\>By\<Parameter Field Name\> - Example - ListUsersByNameForSearchEmployee
 1. Add records
- 1. Add Single Record In Single Table - Add<Entity> - Example - AddUser
- 1. Add Multiple Records In Single Table - Add<Entity>s - Example - AddUsers
+ 1. Add Single Record In Single Table - Add\<Entity\> - Example - AddUser
+ 1. Add Multiple Records In Single Table - Add\<Entity\>s - Example - AddUsers
 1. Update records
  1. Update Fields In Some Table or Multiple Tables - Modify<Logical Name Of Group of fields to be modified>\<By\>\<Logical Name Of Para, VM Of Para\> + Optional \<For,To\>\<Logical Purpose\> 
 1. Other - Logicalname clearly indicating purpose of the method
+
+##### Controller Name #####
+1. We will create one controller per module
+2. Controller file name and class name will be same - \<ModuleName\>Controller.cs
+3. We'll have regions based on features in the module
+4. Route prefix for the controller will be some more meaningful name. Example - ProjectMgmtController - projects. This will be decided by project leader.
+
+##### Action Method Names #####
+1. Action method names will be similar to its equivalent service method name
+2. Action method routes will be meaningful for URL - ProjectMgmtController -> AddProject - /projects/add/

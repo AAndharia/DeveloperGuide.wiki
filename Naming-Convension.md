@@ -26,5 +26,17 @@ This documents describes how to define names of various variables, database tabl
 ##### Region In Service For Features #####
 1. Inside service we create one region for each feature
 
+##### View Model Names #####
+1. Viewmodel is abstract of Single or Multiple entity
+2. Each view model has its own purpose and it is named accordingly - UserInfo, UserAddress, UserProfile, TaskDetail, TaskListItem
+3. We create one file with the name of module and put all view models used in that module inside that file. 
+
 ##### Service Method Names #####
 1. Each service method will always be created inside a region of a feature
+1. Method that selects only one object
+ 1. Get Single Record from Single Entity Without Any Filter - Get\<Entity\>
+ 1. Get Single Record from Single Entity With Filter By Single Parameter - Get\<Entity\>By\<Parameter Field Name\>
+ 1. Get Single Record from Single Entity With Filter By Multiple Parameters - Get\<Entity\>\<By\>\<Logical Name Of Para, VM Of Para\> + Optional \<For,To\>\<Logical Purpose\>
+ 1. Get Single Record from Mixed Entities Without Any Filter - Get\<VM\>\<For,To\>\<Logical Name, Purpose\>
+ 1. Get Single Record from Mixed Entities With Filter By Single Parameter - Get\<VM\>By\<Parameter Field Name\>
+ 1. Get Single Record from Mixed Entities With Filter By Multiple Parameters - Get\<VM\>\<By\>\<Local Name Of Para, VM Of Para\> + Optional \<For,To\>\<Logical Purpose\>1. Method that selects more than one objects

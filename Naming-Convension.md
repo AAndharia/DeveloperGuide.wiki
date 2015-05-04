@@ -47,3 +47,8 @@ This documents describes how to define names of various variables, database tabl
  1. Get List Of Records from Mixed Entities Without Any Filter - List\<VM\>\<For,To\>\<Logical Name, Purpose\> - Example - ListUserInfo
  1. Get List Of Records from Mixed Entities With Filter By Single Parameter  - List\<VM\>By\<Parameter Field Name\> - Example - ListUserInfoByName
  1. Get List Of Records from Mixed Entities With Filter By Multiple Parameters  - List\<VM\>By\<Parameter Field Name\> - Example - ListUsersByNameForSearchEmployee
+1. Add records
+ 1. Add Single Record In Single Table - Add<Entity> - Example - AddUser
+ 1. Add Multiple Records In Single Table - Add<Entity>s - Example - AddUsers
+1. Update records
+ 1. Update Fields In Some Table or Multiple Tables - Modify<Logical Name Of Group of fields to be modified>\<By\>\<Logical Name Of Para, VM Of Para\> + Optional \<For,To\>\<Logical Purpose\> 

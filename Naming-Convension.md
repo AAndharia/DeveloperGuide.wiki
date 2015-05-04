@@ -52,3 +52,4 @@ This documents describes how to define names of various variables, database tabl
  1. Add Multiple Records In Single Table - Add<Entity>s - Example - AddUsers
 1. Update records
  1. Update Fields In Some Table or Multiple Tables - Modify<Logical Name Of Group of fields to be modified>\<By\>\<Logical Name Of Para, VM Of Para\> + Optional \<For,To\>\<Logical Purpose\> 
+1. Other - Logicalname clearly indicating purpose of the method
